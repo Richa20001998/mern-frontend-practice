@@ -1,5 +1,5 @@
 # mern-frontend-practice
-Frontend practice repository containing HTML5 and CSS3 selector exercises.
+Frontend **photography** UI practice page (`Lens Craft`) built with HTML5 and CSS3 during MERN full-stack learning.
 
 ## Files
 - `index.html` — Main HTML exercise page
